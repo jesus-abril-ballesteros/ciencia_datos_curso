@@ -1,0 +1,324 @@
+id_venta,fecha,tienda,categoria,producto,cantidad,precio_unitario,descuento,canal,metodo_pago,cliente_id
+1001,2026-01-12,Quito Sur,Oficina,Cuaderno universitario,4,3.52,0.05,Online,Transferencia,43
+1002,2026-08-23,Quito Norte,Deportes,Balón de fútbol,4,27.38,0.1,Online,Efectivo,111
+1003,2026-06-27,Quito Sur,Electrónica,Cargador USB-C,5,15.01,0.0,Tienda,Tarjeta,34
+1004,2026-03-18,Quito Norte,Electrónica,Parlante Bluetooth,4,48.82,0.15,Tienda,Efectivo,44
+1005,2026-07-02,Quito Norte,Hogar,Juego de sábanas,2,32.44,0.15,Online,Tarjeta,96
+1006,2026-08-06,Quito Sur,Hogar,Organizador,3,13.02,0.0,Online,Tarjeta,39
+1007,2026-02-02,Quito Norte,Electrónica,Parlante Bluetooth,4,49.15,0.0,Tienda,Efectivo,70
+1008,2026-05-06,Quito Sur,Oficina,Resma de papel,4,5.27,0.1,Tienda,Efectivo,60
+1009,2026-09-14,Quito Norte,Oficina,Resma de papel,3,5.56,0.15,Tienda,Tarjeta,63
+1010,2026-02-20,Cuenca,Hogar,Licuadora,5,40.27,0.0,Online,Tarjeta,43
+1011,2026-06-17,Guayaquil,Hogar,Lámpara LED,3,24.06,0.15,Online,Tarjeta,107
+1012,2026-03-18,Quito Norte,Electrónica,Mouse inalámbrico,1,17.86,0.0,Tienda,Tarjeta,81
+1013,2026-08-21,Quito Sur,Hogar,Licuadora,4,43.69,0.0,Online,Transferencia,68
+1014,2026-03-14,Guayaquil,Electrónica,Audífonos,5,36.6,0.0,Tienda,Transferencia,80
+1015,2026-07-30,Guayaquil,Oficina,Cuaderno universitario,3,3.4,0.1,Tienda,Efectivo,74
+1016,2026-03-22,Cuenca,Hogar,Licuadora,250,43.86,0.15,Online,Tarjeta,39
+1017,2026-08-13,Quito Norte,Deportes,Mancuernas 5kg,1,26.74,0.0,Tienda,Tarjeta,11
+1018,2026-09-27,Cuenca,Oficina,Resma de papel,4,5.22,0.1,Tienda,Tarjeta,39
+1019,2026-03-23,Quito Sur,Hogar,Lámpara LED,5,22.74,0.0,Online,Efectivo,116
+1020,2026-01-22,Guayaquil,Hogar,Organizador,2,12.69,0.15,Tienda,Efectivo,102
+1021,2026-05-26,Quito Norte,Deportes,Mancuernas 5kg,3,28.08,0.0,Tienda,Tarjeta,116
+1022,2026-06-20,Quito Norte,Deportes,Botella térmica,,17.39,0.0,Tienda,Tarjeta,39
+1023,2026-02-13,Guayaquil,Deportes,Mancuernas 5kg,1,28.38,0.0,Online,Efectivo,23
+1024,2026-02-15,Guayaquil,Hogar,Juego de sábanas,2,30.14,0.0,Online,Tarjeta,6
+1025,2026-07-10,Quito Norte,Deportes,Balón de fútbol,3,25.01,0.0,Online,Transferencia,69
+1026,2026-08-26,Quito Norte,Deportes,Balón de fútbol,5,26.79,0.15,Online,Efectivo,36
+1027,2026-02-09,Quito Norte,Electrónica,Mouse inalámbrico,5,18.8,0.0,Tienda,Efectivo,89
+1028,2026-05-31,Quito Sur,Hogar,Juego de sábanas,1,30.58,0.1,Online,Tarjeta,70
+1029,2026-06-10,Quito Norte,Hogar,Organizador,1,12.04,0.15,Online,Tarjeta,93
+1030,2026-05-09,Guayaquil,Oficina,Resma de papel,4,5.0,0.0,Online,Transferencia,26
+1031,2026-03-19,Quito Norte,Hogar,Licuadora,3,42.52,0.1,Tienda,,3
+1032,2026-05-08,Quito Norte,Hogar,Organizador,3,12.17,0.05,Online,Tarjeta,60
+1033,2026-04-22,Guayaquil,Oficina,Silla ergonómica,2,131.56,0.0,Online,Tarjeta,67
+1034,2026-08-13,Guayaquil,Electrónica,Audífonos,5,35.81,0.05,Tienda,Efectivo,45
+1035,2026-04-21,Guayaquil,Deportes,Botella térmica,3,17.47,0.15,Tienda,Tarjeta,120
+1036,2026-02-06,Quito Norte,Hogar,Licuadora,3,40.64,0.0,Online,Tarjeta,29
+1037,2026-01-06,Guayaquil,Hogar,Licuadora,5,44.56,0.0,Online,Transferencia,43
+1038,2026-01-21,Quito Sur,Hogar,Lámpara LED,5,22.35,0.0,Online,Tarjeta,95
+1039,2026-02-28,Cuenca,Oficina,Resma de papel,1,5.36,0.0,Online,Transferencia,6
+1040,2026-02-02,Guayaquil,Oficina,Resma de papel,3,4.95,0.05,Tienda,Tarjeta,14
+1041,2026-09-04,quito norte,Hogar,Organizador,1,12.66,0.0,Online,Efectivo,107
+1042,2026-03-28,GUAYAQUIL ,Hogar,Organizador,3,12.15,0.0,Online,Tarjeta,43
+1043,2026-08-09,Quito Norte,Electrónica,Cargador USB-C,3,14.54,0.0,Online,Efectivo,62
+1044,2026-08-27,Quito Sur,Hogar,Juego de sábanas,1,29.35,0.0,Tienda,Tarjeta,39
+1045,2026-01-24,Quito Norte,Oficina,Silla ergonómica,1,129.15,0.15,Online,Transferencia,62
+1046,2026-01-20,Quito Sur,Electrónica,Audífonos,2,33.76,0.0,Online,Efectivo,11
+1047,2026-09-19,Quito Sur,Hogar,Juego de sábanas,4,31.86,0.0,Tienda,Transferencia,38
+1048,2026-04-24,Cuenca,Hogar,Organizador,2,12.12,0.05,Online,Tarjeta,82
+1049,2026-09-24,Cuenca,Oficina,Set de bolígrafos,3,4.91,0.0,Online,Tarjeta,109
+1050,2026-03-12,Quito Sur,Electrónica,Cargador USB-C,4,15.44,0.05,Tienda,Efectivo,25
+1051,2026-08-05,Quito Norte,Oficina,Cuaderno universitario,4,3.54,0.0,Online,Tarjeta,3
+1052,2026-04-06,Quito Sur,Hogar,Juego de sábanas,2,31.46,0.0,Online,Efectivo,21
+1053,2026-06-07,Cuenca,Hogar,Organizador,2,11.57,0.0,Tienda,Tarjeta,120
+1054,2026-09-16,Quito Sur,Hogar,Licuadora,5,45.96,0.15,Online,Tarjeta,18
+1055,2026-08-20,Quito Norte,Oficina,Cuaderno universitario,4,3.6,0.15,Tienda,Tarjeta,57
+1056,2026-06-21,Cuenca,Hogar,Juego de sábanas,2,31.19,0.05,Online,Tarjeta,19
+1057,2026-09-05,Guayaquil,Hogar,Lámpara LED,2,23.15,0.0,Online,Efectivo,35
+1058,2026-08-30,Quito Norte,Deportes,Mancuernas 5kg,2,28.26,0.15,Tienda,Efectivo,5
+1059,2026-07-05,Quito Norte,Electrónica,Parlante Bluetooth,4,50.93,0.15,Online,Transferencia,26
+1060,2026-05-03,Quito Norte,Hogar,Lámpara LED,2,23.41,0.15,Tienda,Efectivo,68
+1061,2026-02-01,Guayaquil,Hogar,Licuadora,3,44.96,0.15,Tienda,Tarjeta,35
+1062,2026-01-19,Cuenca,Deportes,Balón de fútbol,5,26.01,0.1,Tienda,Transferencia,9
+1063,2026-03-30,Guayaquil,Hogar,Licuadora,1,41.8,0.05,Tienda,Efectivo,50
+1064,2026-06-19,Quito Sur,Deportes,Botella térmica,5,15.9,0.15,Online,Tarjeta,24
+1065,2026-01-14,Cuenca,Oficina,Resma de papel,4,5.01,0.15,Online,Tarjeta,25
+1066,2026-05-30,Guayaquil,Hogar,Licuadora,5,41.3,0.15,Online,Efectivo,12
+1067,2026-01-13,Quito Norte,Oficina,Set de bolígrafos,3,4.37,0.0,Online,Tarjeta,51
+1068,2026-08-29,Guayaquil,Electrónica,Parlante Bluetooth,3,47.0,0.1,Tienda,Efectivo,106
+1069,2026-09-11,Quito Norte,Electrónica,Mouse inalámbrico,5,19.37,0.0,Tienda,Tarjeta,28
+1070,2026-08-12,Cuenca,Oficina,Silla ergonómica,1,114.23,0.0,Online,Tarjeta,60
+1071,2026-05-30,Guayaquil,Electrónica,Cargador USB-C,3,15.82,0.15,Online,Efectivo,100
+1072,2026-04-10,Quito Norte,Electrónica,Parlante Bluetooth,1,51.87,0.1,Online,Tarjeta,32
+1073,2026-07-30,Quito Sur,Hogar,Licuadora,2,40.55,0.05,Online,Tarjeta,52
+1074,2026-02-09,Quito Norte,Hogar,Juego de sábanas,5,30.95,0.1,Tienda,Efectivo,119
+1075,2026-06-02,Guayaquil,Oficina,Resma de papel,1,5.65,0.05,Tienda,Tarjeta,112
+1076,2026-05-04,Cuenca,Oficina,Resma de papel,5,5.16,0.05,Online,Transferencia,113
+1077,2026-07-04,Guayaquil,Oficina,Cuaderno universitario,5,3.41,0.0,Tienda,Efectivo,65
+1078,2026-04-29,Guayaquil,Hogar,Lámpara LED,3,23.44,0.0,Online,Tarjeta,12
+1079,2026-03-25,Quito Sur,Electrónica,Audífonos,2,37.76,0.0,Tienda,Tarjeta,106
+1080,2026-01-24,Cuenca,Oficina,Set de bolígrafos,4,4.68,0.0,Tienda,Tarjeta,27
+1081,2026-06-14,Quito Norte,Electrónica,Mouse inalámbrico,2,19.12,0.1,Tienda,Transferencia,51
+1082,2026-01-18,Cuenca,Oficina,Resma de papel,4,5.5,0.0,Online,Efectivo,115
+1083,2026-05-29,Quito Sur,Deportes,Botella térmica,2,15.34,0.15,Online,Efectivo,21
+1084,2026-08-26,Guayaquil,Deportes,Balón de fútbol,1,25.28,0.0,Tienda,Transferencia,71
+1085,2026-05-08,Quito Sur,Electrónica,Parlante Bluetooth,2,49.87,0.0,Tienda,Tarjeta,118
+1086,2026-03-06,Quito Sur,Oficina,Cuaderno universitario,4,3.81,0.0,Tienda,Efectivo,8
+1087,2026-08-21,Guayaquil,Deportes,Mancuernas 5kg,3,28.74,0.0,Tienda,Efectivo,109
+1088,2026-02-21,Quito Norte,Electrónica,Cargador USB-C,5,16.06,0.0,Online,Efectivo,83
+1089,2026-07-18,Quito Norte,Electrónica,Parlante Bluetooth,4,46.0,0.0,Online,Efectivo,90
+1090,2026-06-17,Guayaquil,Hogar,Juego de sábanas,4,29.8,0.1,Online,Tarjeta,92
+1091,2026-02-04,Cuenca,Deportes,Botella térmica,3,-12.5,0.0,Online,Efectivo,117
+1092,2026-06-14,Quito Norte,Electrónica,Cargador USB-C,1,16.07,0.1,Tienda,Tarjeta,49
+1093,2026-01-25,Cuenca,Deportes,Balón de fútbol,3,25.22,0.15,Tienda,Efectivo,95
+1094,2026-05-14,Quito Sur,Hogar,Organizador,3,13.03,0.0,Online,Transferencia,28
+1095,2026-02-16,Quito Sur,Electrónica,Mouse inalámbrico,5,18.94,0.05,Tienda,Transferencia,64
+1096,2026-06-21,Cuenca,Oficina,Cuaderno universitario,2,3.82,0.0,Online,Efectivo,34
+1097,2026-02-21,Quito Sur,Hogar,Organizador,3,11.42,0.0,Tienda,Tarjeta,44
+1098,2026-04-10,Quito Sur,Oficina,Cuaderno universitario,2,3.73,0.05,Tienda,Efectivo,71
+1099,2026-01-10,Guayaquil,Hogar,Organizador,3,13.06,0.0,Online,Efectivo,10
+1100,2026-03-23,Guayaquil,Deportes,Botella térmica,4,17.03,0.1,Online,Efectivo,65
+1101,2026-08-31,Cuenca,Hogar,Juego de sábanas,1,30.6,0.1,Tienda,Tarjeta,36
+1102,2026-09-27,Quito Sur,Deportes,Mancuernas 5kg,,26.93,0.15,Tienda,Transferencia,118
+1103,2026-02-01,Guayaquil,Hogar,Licuadora,3,44.08,0.1,Tienda,Transferencia,85
+1104,2026-02-01,Cuenca,Deportes,Mancuernas 5kg,5,29.77,0.1,Online,Efectivo,97
+1105,2026-03-14,Quito Sur,Electrónica,Cargador USB-C,3,15.69,0.0,Tienda,Tarjeta,75
+1106,2026-01-31,Guayaquil,Deportes,Botella térmica,2,17.58,0.1,Online,Tarjeta,32
+1107,2026-02-13,Guayaquil,Hogar,Lámpara LED,1,22.62,0.0,Tienda,,100
+1108,2026-09-21,Quito Norte,Hogar,Organizador,4,12.94,0.15,Tienda,Tarjeta,28
+1109,2026-05-08,Cuenca,Oficina,Set de bolígrafos,5,4.78,0.0,Online,,108
+1110,2026-06-03,Quito Sur,Deportes,Mancuernas 5kg,5,27.61,0.0,Tienda,Efectivo,113
+1111,2026-02-28,Guayaquil,Electrónica,Mouse inalámbrico,4,18.41,0.0,Tienda,Efectivo,33
+1112,2026-05-05,Cuenca,Oficina,Resma de papel,4,5.44,0.15,Online,Efectivo,85
+1113,2026-05-15,Guayaquil,Oficina,Silla ergonómica,4,131.64,0.0,Tienda,Tarjeta,3
+1114,2026-04-07,Quito Norte,Deportes,Botella térmica,3,17.6,0.0,Tienda,Efectivo,90
+1115,2026-08-25,Guayaquil,Hogar,Licuadora,2,44.28,0.0,Tienda,Tarjeta,95
+1116,2026-08-09,Guayaquil,Deportes,Botella térmica,4,17.37,0.15,Tienda,Efectivo,120
+1117,2026-03-27,Quito Norte,Electrónica,Mouse inalámbrico,2,17.48,0.1,Online,Tarjeta,94
+1118,2026-03-18,Guayaquil,Oficina,Set de bolígrafos,2,4.4,0.05,Tienda,Efectivo,91
+1119,2026-06-03,Cuenca,Deportes,Botella térmica,4,15.97,0.0,Tienda,Tarjeta,115
+1120,2026-04-22,Quito Norte,Oficina,Cuaderno universitario,1,3.77,0.0,Online,Efectivo,1
+1121,2026-07-28,Quito Norte,Oficina,Resma de papel,3,5.09,0.0,Online,Tarjeta,84
+1122,2026-06-19,Quito Norte,Hogar,Juego de sábanas,5,31.19,0.0,Tienda,Tarjeta,117
+1123,2026-07-21,Cuenca,Oficina,Silla ergonómica,3,127.13,0.0,Tienda,Efectivo,42
+1124,2026-03-30,Guayaquil,Oficina,Resma de papel,1,5.52,0.0,Online,Tarjeta,16
+1125,2026-09-12,Guayaquil,Oficina,Cuaderno universitario,3,3.65,0.0,Tienda,Efectivo,73
+1126,2026-01-10,Guayaquil,Oficina,Resma de papel,1,5.11,0.0,Tienda,Efectivo,56
+1127,2026-02-28,Quito Norte,Deportes,Cuerda de saltar,4,8.86,0.0,Tienda,Efectivo,52
+1128,2026-05-18,Guayaquil,Deportes,Mancuernas 5kg,3,28.2,0.0,Online,Efectivo,103
+1129,2026-06-17,Guayaquil,Oficina,Set de bolígrafos,4,4.79,0.0,Online,Tarjeta,76
+1130,2026-01-18,Cuenca,Deportes,Botella térmica,1,15.4,0.0,Tienda,Transferencia,110
+1131,2026-07-04,Guayaquil,Hogar,Licuadora,2,42.35,0.05,Tienda,Tarjeta,53
+1132,2026-05-27,Guayaquil,Hogar,Organizador,3,12.06,0.1,Online,Transferencia,59
+1133,2026-02-09,Quito Norte,Electrónica,Cargador USB-C,4,15.02,0.15,Tienda,Tarjeta,69
+1134,2026-03-24,Cuenca,Deportes,Mancuernas 5kg,2,27.47,0.05,Tienda,Efectivo,87
+1135,2026-07-02,Guayaquil,Deportes,Botella térmica,2,17.51,0.0,Tienda,Tarjeta,83
+1136,2026-01-26,Quito Norte,Electrónica,Audífonos,2,38.26,0.0,Tienda,Tarjeta,32
+1137,2026-06-16,Quito Sur,Oficina,Silla ergonómica,3,115.6,0.05,Online,Tarjeta,90
+1138,2026-02-01,Quito Sur,Hogar,Licuadora,4,40.15,0.1,Online,Efectivo,6
+1139,2026-04-27,Cuenca,Oficina,Resma de papel,1,5.23,0.0,Online,Efectivo,40
+1140,2026-02-25,Quito Sur,Deportes,Balón de fútbol,3,27.39,0.1,Tienda,Efectivo,38
+1141,2026-01-29,Guayaquil,Deportes,Cuerda de saltar,4,8.71,0.0,Online,Tarjeta,31
+1142,2026-04-16,Guayaquil,Oficina,Set de bolígrafos,5,4.48,0.0,Online,Efectivo,111
+1143,2026-08-02,Guayaquil,Oficina,Cuaderno universitario,4,3.45,0.1,Tienda,Efectivo,32
+1144,2026-07-06,Guayaquil,Hogar,Licuadora,4,44.37,0.0,Online,Tarjeta,19
+1145,2026-05-14,Guayaquil,Electrónica,Mouse inalámbrico,1,17.92,0.0,Online,Tarjeta,46
+1146,2026-04-21,Quito Norte,Hogar,Lámpara LED,4,23.18,0.1,Tienda,Efectivo,114
+1147,2026-05-12,Quito Norte,Electrónica,Audífonos,3,34.34,0.0,Tienda,Transferencia,77
+1148,2026-04-22,Guayaquil,Deportes,Mancuernas 5kg,2,26.83,0.0,Online,Efectivo,80
+1149,2026-08-03,Guayaquil,Oficina,Cuaderno universitario,1,3.47,0.0,Tienda,Efectivo,112
+1150,2026-02-25,Quito Sur,Deportes,Cuerda de saltar,5,9.31,0.15,Online,Transferencia,10
+1151,2026-07-19,Cuenca,Deportes,Balón de fútbol,2,25.95,0.0,Tienda,Efectivo,39
+1152,2026-08-13,Quito Sur,Deportes,Mancuernas 5kg,1,30.11,0.0,Online,Efectivo,101
+1153,2026-05-27,Quito Sur,Electrónica,Cargador USB-C,5,14.41,0.0,Tienda,Tarjeta,12
+1154,2026-02-15,Guayaquil,Oficina,Set de bolígrafos,1,4.52,0.1,Tienda,Tarjeta,13
+1155,2026-01-06,Cuenca,Deportes,Balón de fútbol,1,25.37,0.05,Tienda,Tarjeta,66
+1156,2026-07-22,Quito Norte,Deportes,Mancuernas 5kg,2,27.29,0.0,Online,Tarjeta,91
+1157,2026-03-01,Quito Norte,Oficina,Silla ergonómica,2,119.66,0.0,Tienda,Efectivo,99
+1158,2026-05-22,Guayaquil,Deportes,Balón de fútbol,3,25.02,0.0,Online,Efectivo,106
+1159,2026-03-14,Guayaquil,Deportes,Botella térmica,1,15.69,0.05,Online,Tarjeta,106
+1160,2026-05-08,Quito Norte,Oficina,Resma de papel,4,5.06,0.1,Tienda,Efectivo,52
+1161,2026-01-22,Cuenca,Oficina,Resma de papel,999,5.1,0.15,Tienda,Tarjeta,29
+1162,2026-06-23,Quito Sur,Deportes,Cuerda de saltar,4,9.71,0.0,Tienda,Efectivo,114
+1163,2026-06-28,Guayaquil,Deportes,Cuerda de saltar,1,9.48,0.1,Tienda,Tarjeta,66
+1164,2026-03-17,Quito Norte,Hogar,Organizador,5,12.74,0.0,Tienda,Tarjeta,84
+1165,2026-06-09,Quito Sur,Oficina,Silla ergonómica,4,126.2,0.0,Online,Efectivo,84
+1166,2026-08-13,Guayaquil,Deportes,Balón de fútbol,2,23.84,0.05,Tienda,Tarjeta,55
+1167,2026-01-30,Quito Norte,Electrónica,Audífonos,1,38.18,0.15,Online,,40
+1168,2026-06-18,Guayaquil,Electrónica,Cargador USB-C,3,16.16,0.1,Online,Tarjeta,47
+1169,2026-02-15,Quito Norte,Hogar,Organizador,3,11.93,0.15,Online,Tarjeta,17
+1170,2026-01-05,Quito Sur,Electrónica,Cargador USB-C,4,16.47,0.0,Online,Tarjeta,91
+1171,2026-04-11,Guayaquil,Oficina,Silla ergonómica,2,115.46,0.05,Online,Tarjeta,17
+1172,2026-05-10,Quito Norte,Deportes,Botella térmica,1,16.21,0.0,Online,Efectivo,56
+1173,2026-01-10,Quito Norte,Oficina,Cuaderno universitario,4,3.72,0.1,Online,Transferencia,38
+1174,2026-04-04,Quito Norte,Deportes,Cuerda de saltar,3,8.63,0.1,Tienda,Tarjeta,33
+1175,2026-04-06,Quito Norte,Oficina,Set de bolígrafos,2,4.84,0.15,Tienda,Tarjeta,92
+1176,2026-04-22,Quito Norte,Oficina,Resma de papel,4,5.53,0.15,Tienda,Transferencia,12
+1177,2026-03-14,Quito Sur,Hogar,Licuadora,4,41.37,0.05,Tienda,Tarjeta,62
+1178,2026-05-19,Guayaquil,Electrónica,Cargador USB-C,4,16.25,0.0,Online,Transferencia,59
+1179,2026-01-10,Quito Sur,Oficina,Silla ergonómica,1,127.42,0.0,Tienda,Transferencia,68
+1180,2026-04-09,Guayaquil,Hogar,Lámpara LED,1,22.6,0.05,Tienda,Tarjeta,43
+1181,2026-05-25,Quito Norte,Deportes,Cuerda de saltar,4,9.11,0.05,Tienda,Efectivo,14
+1182,2026-02-10,Quito Norte,Electrónica,Parlante Bluetooth,5,50.09,0.0,Tienda,Tarjeta,9
+1183,2026-06-05,Quito Norte,Hogar,Organizador,4,11.94,0.1,Online,Transferencia,6
+1184,2026-04-22,Quito Sur,Electrónica,Cargador USB-C,4,16.01,0.0,Online,Tarjeta,59
+1185,2026-04-15,Quito Norte,Hogar,Lámpara LED,2,21.84,0.1,Tienda,Efectivo,53
+1186,2026-04-16,Guayaquil,Deportes,Mancuernas 5kg,2,29.39,0.1,Online,Transferencia,115
+1187,2026-09-10,Cuenca,Oficina,Set de bolígrafos,5,4.92,0.05,Tienda,Transferencia,43
+1188,2026-02-24,Cuenca,Deportes,Botella térmica,5,16.69,0.15,Online,Efectivo,35
+1189,2026-02-25,Guayaquil,Hogar,Licuadora,5,45.72,0.0,Online,Tarjeta,42
+1190,2026-08-15,Guayaquil,Oficina,Resma de papel,5,5.06,0.0,Tienda,Tarjeta,116
+1191,2026-04-24,Cuenca,Electrónica,Mouse inalámbrico,5,18.85,0.1,Tienda,Tarjeta,27
+1192,2026-03-31,Quito Norte,Deportes,Mancuernas 5kg,,27.73,0.1,Tienda,,11
+1193,2026-08-05,Quito Sur,Electrónica,Cargador USB-C,3,14.58,0.05,Tienda,Tarjeta,29
+1194,2026-03-10,Quito Norte,Electrónica,Parlante Bluetooth,,47.44,0.15,Tienda,Tarjeta,95
+1195,2026-04-09,Guayaquil,Hogar,Organizador,4,12.45,0.0,Online,Efectivo,8
+1196,2026-01-22,Quito Norte,Electrónica,Mouse inalámbrico,,19.54,0.0,Online,Efectivo,38
+1197,2026-05-24,Quito Norte,Oficina,Cuaderno universitario,,3.76,0.0,Online,Tarjeta,78
+1198,2026-05-13,Guayaquil,Hogar,Licuadora,3,45.65,0.05,Tienda,Transferencia,37
+1199,2026-04-23,Cuenca,Electrónica,Parlante Bluetooth,4,50.14,0.15,Online,Tarjeta,14
+1200,2026-07-08,Guayaquil,Electrónica,Parlante Bluetooth,5,47.15,0.05,Tienda,Efectivo,84
+1201,2026-03-09,Cuenca ,Oficina,Resma de papel,5,5.0,0.15,Tienda,Tarjeta,57
+1202,2026-02-15,Quito Norte,Electrónica,Parlante Bluetooth,3,47.27,0.0,Tienda,Tarjeta,104
+1203,2026-07-18,Quito Sur,Deportes,Mancuernas 5kg,1,28.04,0.15,Tienda,Tarjeta,104
+1204,2026-03-25,Cuenca,Hogar,Juego de sábanas,4,30.78,0.05,Online,Transferencia,116
+1205,2026-01-08,Quito Norte,Oficina,Set de bolígrafos,5,4.87,0.0,Tienda,Tarjeta,79
+1206,2026-05-03,Quito Norte,Electrónica,Audífonos,3,35.44,0.15,Tienda,Tarjeta,20
+1207,2026-05-04,Guayaquil,Hogar,Licuadora,5,43.92,0.0,Tienda,Transferencia,118
+1208,2026-02-24,Guayaquil,Electrónica,Cargador USB-C,3,15.22,0.1,Tienda,Transferencia,24
+1209,2026-03-12,Quito Sur,Deportes,Botella térmica,5,15.36,0.05,Tienda,Efectivo,67
+1210,2026-05-10,Quito Norte,Deportes,Botella térmica,4,15.26,0.0,Online,Tarjeta,15
+1211,2026-04-11,Quito Norte,Oficina,Resma de papel,2,5.06,0.05,Tienda,Transferencia,72
+1212,2026-03-31,Quito Norte,Oficina,Set de bolígrafos,5,4.58,0.05,Online,Tarjeta,1
+1213,2026-06-26,Quito Norte,Deportes,Botella térmica,2,17.5,0.15,Tienda,Efectivo,68
+1214,2026-05-18,Guayaquil,Hogar,Juego de sábanas,5,28.6,0.05,Tienda,Tarjeta,59
+1215,2026-01-26,Quito Norte,Deportes,Botella térmica,4,16.61,0.05,Online,Efectivo,56
+1216,2026-06-10,Quito Norte,Hogar,Licuadora,4,44.05,0.0,Tienda,Transferencia,8
+1217,2026-03-01,Quito Norte,Hogar,Organizador,3,11.8,0.0,Tienda,Tarjeta,35
+1218,2026-05-01,Quito Norte,Oficina,Silla ergonómica,1,129.62,0.0,Online,Efectivo,82
+1219,2026-08-11,Cuenca,Oficina,Silla ergonómica,4,130.68,0.0,Online,Efectivo,50
+1220,2026-01-10,Quito Norte,Oficina,Cuaderno universitario,3,3.43,0.0,Online,Tarjeta,60
+1221,2026-07-23,Quito Norte,Hogar,Juego de sábanas,2,31.73,0.0,Tienda,Efectivo,28
+1222,2026-04-04,Quito Norte,Oficina,Set de bolígrafos,1,4.46,0.15,Tienda,Efectivo,41
+1223,2026-08-26,Quito Norte,Hogar,Juego de sábanas,1,29.62,0.0,Tienda,Tarjeta,93
+1224,2026-08-08,Guayaquil,Electrónica,Cargador USB-C,1,14.65,0.05,Tienda,Tarjeta,76
+1225,2026-06-14,Guayaquil,Electrónica,Cargador USB-C,1,16.28,0.15,Tienda,Efectivo,26
+1226,2026-03-29,Quito Norte,Deportes,Botella térmica,3,15.97,0.1,Online,Efectivo,36
+1227,2026-09-09,Cuenca,Oficina,Resma de papel,5,5.02,0.1,Tienda,Tarjeta,77
+1228,2026-03-11,Quito Sur,Oficina,Set de bolígrafos,3,4.4,0.0,Online,Efectivo,89
+1229,2026-06-23,Quito Norte,Deportes,Mancuernas 5kg,1,28.57,0.0,Tienda,Tarjeta,94
+1230,2026-06-06,Guayaquil,Oficina,Set de bolígrafos,1,4.55,0.1,Tienda,Efectivo,106
+1231,2026-04-26,Quito Sur,Hogar,Organizador,4,13.14,0.1,Online,Tarjeta,97
+1232,2026-05-12,Guayaquil,Oficina,Set de bolígrafos,5,4.53,0.15,Tienda,Tarjeta,118
+1233,2026-02-13,Quito Norte,Deportes,Cuerda de saltar,4,9.31,0.0,Online,Tarjeta,120
+1234,2026-03-29,Quito Norte,Hogar,Licuadora,2,41.12,0.0,Online,Tarjeta,37
+1235,2026-07-16,Quito Sur,Deportes,Balón de fútbol,5,24.33,0.05,Tienda,Tarjeta,76
+1236,2026-06-11,Guayaquil,Hogar,Organizador,,12.2,0.1,Tienda,Transferencia,120
+1237,2026-05-30,Quito Norte,Oficina,Resma de papel,5,5.17,0.0,Online,Tarjeta,15
+1238,2026-03-18,Cuenca,Hogar,Licuadora,3,43.34,0.0,Tienda,Efectivo,2
+1239,2026-06-13,Quito Norte,Deportes,Botella térmica,2,16.23,0.15,Online,Transferencia,2
+1240,2026-09-04,Quito Sur,Hogar,Licuadora,4,41.56,0.0,Tienda,Tarjeta,69
+1241,2026-08-03,Cuenca,Oficina,Set de bolígrafos,,4.46,0.0,Tienda,Efectivo,29
+1242,2026-04-01,Quito Norte,Deportes,Cuerda de saltar,2,9.0,0.0,Tienda,Tarjeta,49
+1243,2026-08-29,Cuenca,Oficina,Resma de papel,2,5.36,0.15,Online,Tarjeta,4
+1244,2026-05-15,Quito Norte,Oficina,Silla ergonómica,3,130.32,0.1,Online,Tarjeta,34
+1245,2026-04-07,Quito Norte,Deportes,Mancuernas 5kg,5,28.37,0.05,Tienda,Efectivo,64
+1246,2026-03-31,Quito Sur,Oficina,Set de bolígrafos,5,4.41,0.0,Online,Efectivo,13
+1247,2026-05-21,Quito Norte,Hogar,Organizador,3,12.43,0.0,Tienda,Tarjeta,61
+1248,2026-06-22,Quito Norte,Hogar,Lámpara LED,1,21.64,0.1,Tienda,Efectivo,89
+1249,2026-07-03,Quito Norte,Electrónica,Parlante Bluetooth,3,48.69,0.0,Online,Efectivo,120
+1250,2026-09-19,Guayaquil,Hogar,Organizador,1,12.83,0.0,Online,Tarjeta,80
+1251,2026-09-13,Quito Sur,Oficina,Cuaderno universitario,5,3.82,0.0,Tienda,Efectivo,58
+1252,2026-04-19,Quito Sur,Hogar,Juego de sábanas,1,29.43,0.0,Online,Tarjeta,109
+1253,2026-02-28,Quito Norte,Deportes,Botella térmica,5,15.21,0.05,Online,Tarjeta,23
+1254,2026-07-26,Quito Norte,Hogar,Licuadora,2,43.51,0.1,Online,Transferencia,25
+1255,2026-07-02,Quito Norte,Oficina,Resma de papel,2,5.16,0.0,Tienda,Tarjeta,58
+1256,2026-06-17,Guayaquil,Electrónica,Mouse inalámbrico,3,18.17,0.15,Online,Tarjeta,28
+1257,2026-08-04,Cuenca,Deportes,Botella térmica,5,17.08,0.0,Tienda,Tarjeta,108
+1258,2026-07-03,Quito Norte,Hogar,Organizador,4,13.17,0.05,Tienda,Tarjeta,113
+1259,2026-08-01,Quito Norte,Oficina,Silla ergonómica,3,116.88,0.0,Online,Transferencia,113
+1260,2026-09-08,Guayaquil,Hogar,Lámpara LED,2,21.7,0.0,Tienda,Tarjeta,120
+1261,2026-02-01,Quito Sur,Electrónica,Cargador USB-C,2,15.03,0.1,Tienda,Efectivo,3
+1262,2026-01-10,Quito Norte,Oficina,Silla ergonómica,2,119.56,0.1,Tienda,Tarjeta,89
+1263,2026-02-28,Quito Sur,Electrónica,Audífonos,3,35.67,0.0,Tienda,Tarjeta,71
+1264,2026-05-26,Quito Norte,Deportes,Botella térmica,4,16.89,0.0,Tienda,Tarjeta,97
+1265,2026-06-25,Guayaquil,Hogar,Lámpara LED,4,21.36,0.0,Tienda,Tarjeta,69
+1266,2026-03-10,Guayaquil,Oficina,Resma de papel,3,5.21,0.0,Tienda,Tarjeta,50
+1267,2026-01-10,Cuenca,Deportes,Botella térmica,1,17.18,0.15,Tienda,Tarjeta,102
+1268,2026-05-25,Guayaquil,Hogar,Lámpara LED,5,21.2,0.1,Tienda,Tarjeta,97
+1269,2026-09-21,Quito Sur,Electrónica,Parlante Bluetooth,5,50.97,0.05,Tienda,Efectivo,53
+1270,2026-08-06,Guayaquil,Electrónica,Parlante Bluetooth,1,50.0,0.15,Tienda,Efectivo,30
+1271,2026-09-22,Guayaquil,Oficina,Resma de papel,1,5.24,0.0,Online,Tarjeta,95
+1272,2026-02-08,Cuenca,Hogar,Juego de sábanas,4,31.49,0.15,Online,Tarjeta,79
+1273,2026-04-19,Quito Sur,Deportes,Mancuernas 5kg,4,29.06,0.05,Tienda,Tarjeta,54
+1274,2026-07-31,Cuenca,Hogar,Licuadora,4,41.03,0.1,Tienda,Tarjeta,107
+1275,2026-01-23,Guayaquil,Oficina,Silla ergonómica,3,124.37,0.0,Tienda,Efectivo,11
+1276,2026-06-16,Quito Norte,Deportes,Botella térmica,4,16.59,0.0,Tienda,Tarjeta,39
+1277,2026-09-15,Quito Norte,Oficina,Resma de papel,3,5.3,0.0,Tienda,Efectivo,40
+1278,2026-07-10,Quito Norte,Deportes,Mancuernas 5kg,3,27.55,0.0,Tienda,Efectivo,91
+1279,2026-05-13,Guayaquil,Oficina,Cuaderno universitario,1,3.67,0.0,Online,Transferencia,18
+1280,2026-01-05,Quito Norte,Electrónica,Cargador USB-C,2,15.01,0.05,Tienda,Efectivo,84
+1281,2026-05-15,Quito Norte,Electrónica,Mouse inalámbrico,4,17.78,0.0,Tienda,Tarjeta,15
+1282,2026-01-16,Guayaquil,Oficina,Silla ergonómica,1,126.38,0.1,Tienda,Efectivo,68
+1283,2026-09-24,Cuenca,Electrónica,Mouse inalámbrico,5,19.46,0.15,Tienda,,86
+1284,2026-02-09,Cuenca,Electrónica,Audífonos,2,38.47,0.0,Online,Tarjeta,38
+1285,2026-03-02,Guayaquil,Hogar,Licuadora,1,40.36,0.0,Tienda,Tarjeta,67
+1286,2026-08-21,Quito Sur,Electrónica,Cargador USB-C,4,14.73,0.0,Online,Transferencia,101
+1287,2026-02-27,Cuenca,Deportes,Balón de fútbol,5,27.19,0.05,Online,Tarjeta,51
+1288,2026-03-30,Guayaquil,Electrónica,Mouse inalámbrico,2,17.54,0.1,Tienda,Tarjeta,36
+1289,2026-05-09,Guayaquil,Electrónica,Parlante Bluetooth,4,51.62,0.0,Tienda,Efectivo,109
+1290,2026-02-15,Quito Norte,Deportes,Balón de fútbol,4,23.89,0.15,Online,Tarjeta,101
+1291,2026-09-03,Guayaquil,Oficina,Resma de papel,2,5.54,0.0,Tienda,Tarjeta,23
+1292,2026-05-07,Guayaquil,Oficina,Resma de papel,2,5.53,0.0,Tienda,Tarjeta,28
+1293,2026-01-17,Guayaquil,Deportes,Mancuernas 5kg,3,28.87,0.15,Online,Tarjeta,104
+1294,2026-01-17,Quito Sur,Electrónica,Cargador USB-C,4,14.87,0.05,Online,Tarjeta,19
+1295,2026-03-30,Guayaquil,Hogar,Lámpara LED,5,21.45,0.0,Online,Efectivo,102
+1296,2026-02-26,Guayaquil,Deportes,Botella térmica,5,15.76,0.0,Tienda,,42
+1297,2026-07-26,Cuenca,Electrónica,Audífonos,1,36.45,0.15,Tienda,Transferencia,54
+1298,2026-06-26,Quito Norte,Hogar,Juego de sábanas,3,29.17,0.1,Tienda,Efectivo,3
+1299,2026-08-27,Quito Norte,Oficina,Resma de papel,4,5.39,0.0,Online,Efectivo,114
+1300,2026-04-24,Cuenca,Deportes,Mancuernas 5kg,1,28.06,0.05,Tienda,Tarjeta,21
+1301,2026-07-31,Quito Norte,Oficina,Silla ergonómica,3,129.96,0.1,Tienda,Efectivo,29
+1302,2026-06-27,Guayaquil,Deportes,Botella térmica,5,16.79,0.0,Online,Tarjeta,71
+1303,2026-08-29,Quito Norte,Electrónica,Mouse inalámbrico,2,18.09,0.0,Online,Tarjeta,41
+1304,2026-03-18,Guayaquil,Electrónica,Parlante Bluetooth,5,48.92,0.1,Tienda,Efectivo,105
+1305,2026-09-24,Cuenca,Oficina,Cuaderno universitario,1,3.84,0.15,Tienda,Transferencia,77
+1306,2026-03-09,Quito Norte,Hogar,Juego de sábanas,3,30.83,0.1,Tienda,Tarjeta,17
+1307,2026-01-09,Guayaquil,Deportes,Mancuernas 5kg,4,30.34,0.0,Online,Transferencia,14
+1308,2026-01-21,Quito Norte,Deportes,Botella térmica,3,15.71,0.0,Tienda,,38
+1309,2026-02-24,Quito Sur,Oficina,Set de bolígrafos,5,4.83,0.0,Tienda,Tarjeta,61
+1310,2026-09-19,Guayaquil,Electrónica,Audífonos,4,33.47,0.0,Tienda,,11
+1311,2026-03-15,Quito Norte,Oficina,Cuaderno universitario,4,3.72,0.15,Tienda,Efectivo,35
+1312,2026-01-07,Quito Norte,Hogar,Organizador,3,12.59,0.1,Tienda,Tarjeta,30
+1313,2026-08-03,Guayaquil,Oficina,Silla ergonómica,3,130.79,0.0,Online,Efectivo,35
+1314,2026-05-13,Quito Sur,Hogar,Organizador,5,12.13,0.0,Tienda,Efectivo,101
+1315,2026-05-06,Quito Norte,Oficina,Set de bolígrafos,5,4.69,0.15,Tienda,Efectivo,49
+1316,2026-06-25,Quito Sur,Deportes,Botella térmica,3,15.92,0.15,Online,Tarjeta,97
+1317,2026-07-18,Quito Norte,Electrónica,Cargador USB-C,1,14.53,0.1,Online,Tarjeta,95
+1318,2026-07-23,Quito Norte,Hogar,Licuadora,1,45.67,0.0,Tienda,Transferencia,40
+1319,2026-03-05,Quito Norte,Oficina,Set de bolígrafos,3,4.43,0.0,Tienda,Tarjeta,70
+1320,2026-09-22,Quito Norte,Deportes,Cuerda de saltar,1,8.66,0.0,Tienda,,5
+1006,2026-08-06,Quito Sur,Hogar,Organizador,3,13.02,0.0,Online,Tarjeta,39
+1078,2026-04-29,Guayaquil,Hogar,Lámpara LED,3,23.44,0.0,Online,Tarjeta,12
+1131,2026-07-04,Guayaquil,Hogar,Licuadora,2,42.35,0.05,Tienda,Tarjeta,53
