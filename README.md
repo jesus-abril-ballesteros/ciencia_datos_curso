@@ -1,0 +1,2 @@
+# ciencia_datos_curso
+Scrips_sesion_2_ciencia datos
